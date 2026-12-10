@@ -1,0 +1,10 @@
+# Dependabot: weekly dependency & security updates.
+version: 2
+updates:
+  - package-ecosystem: "docker"
+    directory: "/Examples/blink/.devcontainer"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    labels: ["dependencies"]
