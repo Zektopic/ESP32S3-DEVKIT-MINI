@@ -1,0 +1,40 @@
+# KiCad temporary, cache, and backup files
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*.lck
+*.000
+*.drc
+*.erc
+*.rpt
+
+# ESP-IDF build outputs and local backups
+build/
+sdkconfig.old
+
+# Python / pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
