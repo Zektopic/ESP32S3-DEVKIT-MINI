@@ -22,5 +22,5 @@ For non-sensitive hardware design improvements (routing, silkscreen, BOM correct
 ## Security & Hardware Hygiene Guidelines
 
 - **No committed secrets**: Never commit Wi-Fi SSIDs/passwords, TLS certificates, flash-encryption keys, secure-boot signing keys, or API tokens in `sdkconfig`, C source files, or `.env` files.
-- **USB power safety**: Do not connect multiple USB ports (`J3` Type-C, `J4` Mini-B, `J5` Micro-AB) simultaneously. All three connectors share `VBUS`, `USB_DP`, and `USB_DN`.
+- **Power safety**: Power the board from one source at a time: USB-C (`J3`), the `5V` pin or the `3V3` pin. Never feed the `3V3` pin while USB or 5 V is connected.
 - **Pre-fabrication verification**: Always run KiCad ERC and DRC and verify BOM component values and footprint compatibility before ordering PCBs or soldering.
